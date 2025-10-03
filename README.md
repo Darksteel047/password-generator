@@ -36,7 +36,7 @@ Demonstrates **functions, loops, dictionaries, and the random module**.
 4. The program outputs the generated password:
 
    ```
-   Your password is: Gk9bT2rQ
+   Your password is: uQgByrQAsr
    ```
 
 ---
@@ -55,7 +55,8 @@ Demonstrates **functions, loops, dictionaries, and the random module**.
 ## Examples
 
 ```
-gen_password(8, "Aa1") → 'bT9kP2rQ'
-gen_password(10, "Aa@") → 'Gk@bT!QrL'
+gen_password(8, "Aa1") → 'ojxQCLqb'
+gen_password(10, "Aa@") → 'MNT%&sg@SU'
+
 
 
